@@ -1,4 +1,4 @@
-![Banner](https://i.imgur.com/VBKh94k.gif)
+![Banner](https://i.imgur.com/hHxaZ6k.png)
 
 ### Full Stack Developer @ Apart Studio & ONE
 
