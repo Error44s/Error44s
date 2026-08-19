@@ -20,3 +20,7 @@ While much of my enterprise work remains closed-source, I strongly believe in th
 I am always open to discussing tech, sharing experiences, or collaborating on interesting projects.
 
 * Portfolio & Links: [Say Hi](https://error44.tech/)
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" />
+</p>
