@@ -1,6 +1,6 @@
 ![Banner](https://i.imgur.com/hHxaZ6k.png)
 
-### Full Stack Developer @ Apart Studio & ONE
+### Full Stack Developer @ Apple & ONE
 
 > Building tools for developers, by developers. Passionate about clean code, scalable architecture, and open-source collaboration.
 
