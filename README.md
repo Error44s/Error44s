@@ -1,4 +1,4 @@
-![Banner](https://i.imgur.com/hHxaZ6k.png)
+![Banner](https://i.imgur.com/7YxeAH3.png)
 
 ### Full Stack Developer @ Apple & ONE
 
